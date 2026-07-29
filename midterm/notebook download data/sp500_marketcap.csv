@@ -1,0 +1,283 @@
+Rank,Ticker,Company,Sector,Industry,Country, Market Cap ,P/E,Price,Volume,Beta,Dividend Yield,52-Week High,52-Week Low,EPS Growth,Revenue Growth,1-Year Return,5-Year Annualized Return
+1,NVDA,NVIDIA Corporation,Technology,Semiconductors,United States," $5,110,000,000,000.00 ",32.25688,210.96,147203662,2.211,0.47,236.54,162.02,2.145,0.852,0.287269717,0.595828852
+2,AAPL,Apple Inc.,Technology,Consumer Electronics,United States," $4,630,000,000,000.00 ",38.174335,315.32,32466135,1.097,0.34,317.4,201.5,0.218,0.166,0.490376903,0.175125555
+3,GOOGL,Alphabet Inc.,Communication Services,Internet Content & Information,United States," $4,360,000,000,000.00 ",27.244852,357.18,17441180,1.247,0.25,408.61,179.68,0.82,0.218,1.016658868,0.232287384
+4,MSFT,Microsoft Corporation,Technology,Software - Infrastructure,United States," $2,860,000,000,000.00 ",22.93627,385.1,24111839,1.13,0.95,555.45,349.2,0.234,0.183,-0.225939227,0.076790588
+5,TSM,Taiwan Semiconductor Manufacturing Company Limited,Technology,Semiconductors,Taiwan," $2,250,000,000,000.00 ",37.748695,434.11,9558426,1.246,0.87,479,223.7,0.584,0.351,0.910302156,0.309234733
+6,AVGO,Broadcom Inc.,Technology,Semiconductors,United States," $1,900,000,000,000.00 ",66.66167,399.97,13913232,1.462,0.65,495,269.58,0.854,0.479,0.462965245,0.554225576
+7,META,"Meta Platforms, Inc.",Communication Services,Internet Content & Information,United States," $1,700,000,000,000.00 ",24.33491,669.21,39398167,1.246,0.31,796.25,520.26,0.624,0.331,-0.076778761,0.138536704
+8,MU,"Micron Technology, Inc.",Technology,Semiconductors,United States," $1,110,000,000,000.00 ",22.126074,979.3,31054394,2.142,0.05,1255,103.38,13.685,3.457,6.967442182,0.661509099
+9,LLY,Eli Lilly and Company,Healthcare,Drug Manufacturers - General,United States," $1,060,000,000,000.00 ",42.19311,1188.58,1597562,0.506,0.58,1249.45,623.78,1.699,0.555,0.513929082,0.395390763
+10,WMT,Walmart Inc.,Consumer Defensive,Discount Stores,United States," $906,000,000,000.00 ",40.105637,113.9,12439814,0.603,0.87,135.16,94.38,0.194,0.073,0.210755907,0.210928444
+11,JPM,JPMorgan Chase & Co.,Financial Services,Banks - Diversified,United States," $902,000,000,000.00 ",16.10675,336.47,3749315,0.982,1.79,343.45,279.1,0.172,0.127,0.189864152,0.192939801
+12,ASML,ASML Holding N.V.,Technology,Semiconductor Equipment & Materials,Netherlands," $693,000,000,000.00 ",60.967434,1797.32,1190438,1.394,0.49,1999.96,683.48,0.192,0.132,1.258355746,0.21623411
+13,V,Visa Inc.,Financial Services,Credit Services,United States," $664,000,000,000.00 ",30.398085,348.97,3375740,0.754,0.77,365.02,293.89,0.355,0.171,-0.011671304,0.087883521
+14,JNJ,Johnson & Johnson,Healthcare,Drug Manufacturers - General,United States," $619,000,000,000.00 ",29.777521,256.98,5217403,0.235,2.07,269.43,154.8,-0.529,0.099,0.670371652,0.11797348
+15,XOM,ExxonMobil Holdings Corporation,Energy,Oil & Gas Integrated,United States," $576,000,000,000.00 ",23.380472,138.88,9230757,0.162,2.97,176.41,105.53,-0.434,0.026,0.246906499,0.222632971
+16,AMAT,"Applied Materials, Inc.",Technology,Semiconductor Equipment & Materials,United States," $478,000,000,000.00 ",56.839622,602.5,6254722,1.567,0.36,739.67,154.47,0.335,0.114,2.064787179,0.357051655
+17,CSCO,"Cisco Systems, Inc.",Technology,Communication Equipment,United States," $478,000,000,000.00 ",40.436665,121.31,25169904,1.007,1.38,130.37,65.75,0.371,0.12,0.80078372,0.212813601
+18,MA,Mastercard Incorporated,Financial Services,Credit Services,United States," $465,000,000,000.00 ",30.482637,526.74,1610377,0.729,0.66,601.77,464.52,0.212,0.158,-0.059443516,0.076445011
+19,CAT,Caterpillar Inc.,Industrials,Farm & Heavy Construction Machinery,United States," $439,000,000,000.00 ",47.38358,952.41,1954477,1.565,0.68,1073.46,402.23,0.302,0.222,1.357694777,0.367047393
+20,ABBV,AbbVie Inc.,Healthcare,Drug Manufacturers - General,United States," $438,000,000,000.00 ",122.2069,248.08,5416160,0.283,2.79,261.64,184.63,-0.462,0.124,0.313651155,0.205595191
+21,LRCX,Lam Research Corporation,Technology,Semiconductor Equipment & Materials,United States," $438,000,000,000.00 ",66.22495,350.33,6870083,1.805,0.3,438.5,90.94,0.408,0.238,2.485740057,0.426830192
+22,BAC,Bank of America Corporation,Financial Services,Banks - Diversified,United States," $423,000,000,000.00 ",14.806451,59.67,16569298,1.175,1.88,60.83,44.75,0.244,0.081,0.298058721,0.106804367
+23,COST,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,United States," $406,000,000,000.00 ",46.089035,916.25,2056714,0.872,0.64,1096.5,844.06,0.455,0.215,-0.050261516,0.188726182
+24,ORCL,Oracle Corporation,Technology,Software - Infrastructure,United States," $405,000,000,000.00 ",24.082191,140.64,26601250,1.712,1.39,345.72,134.57,0.219,0.206,-0.394710772,0.11653275
+25,UNH,UnitedHealth Group Incorporated,Healthcare,Healthcare Plans,United States," $386,000,000,000.00 ",31.950338,424.62,3794034,0.633,2.15,434.3,234.6,0.007,0.02,0.455684677,0.021891897
+26,GE,GE Aerospace,Industrials,Aerospace & Defense,United States," $375,000,000,000.00 ",44.62981,359.27,1661962,1.348,0.52,382.97,254.66,-0.018,0.247,0.429680852,0.413542038
+27,KO,The Coca-Cola Company,Consumer Defensive,Beverages - Non-Alcoholic,United States," $359,000,000,000.00 ",26.254715,83.49,8403371,0.349,2.54,85.68,65.35,0.182,0.121,0.230536144,0.121988542
+28,CVX,Chevron Corporation,Energy,Oil & Gas Integrated,United States," $351,000,000,000.00 ",30.78534,176.4,4327977,0.488,4.04,214.71,146.49,-0.445,0.023,0.192113329,0.157597201
+29,PG,The Procter & Gamble Company,Consumer Defensive,Household & Personal Products,United States," $342,000,000,000.00 ",21.497074,147.04,8613336,0.38,2.9,167.25,137.62,0.058,0.074,-0.045555914,0.04023456
+30,HD,"The Home Depot, Inc.",Consumer Cyclical,Home Improvement Retail,United States," $342,000,000,000.00 ",24.382101,343.3,1873327,0.951,2.71,426.75,289.1,-0.043,0.048,-0.055913516,0.038637175
+31,GS,"The Goldman Sachs Group, Inc.",Financial Services,Capital Markets,United States," $311,000,000,000.00 ",19.269176,1055.18,816164,1.292,1.71,1125,691.3,0.242,0.145,0.517967933,0.256720086
+32,KLAC,KLA Corporation,Technology,Semiconductor Equipment & Materials,United States," $302,000,000,000.00 ",65.40113,231.52,7096834,1.407,0.4,307.37,83.224,0.118,0.115,1.509230453,0.507123987
+33,GEV,GE Vernova Inc.,Industrials,Specialty Industrial Machinery,United States," $293,000,000,000.00 ",31.945274,1091.57,1110639,0.935,0.18,1195.94,530.16,18.165,0.163,1.029302788,1.530529185
+34,TXN,Texas Instruments Incorporated,Technology,Semiconductors,United States," $283,000,000,000.00 ",53.15017,311.46,4016333,1.31,1.84,334.03,152.73,0.313,0.186,0.457689159,0.133616625
+35,PM,Philip Morris International Inc.,Consumer Defensive,Tobacco,United States," $283,000,000,000.00 ",25.580282,181.62,4382105,0.405,3.25,193.05,142.11,-0.093,0.091,0.039823182,0.184370499
+36,DELL,Dell Technologies Inc.,Technology,Computer Hardware,United States," $281,000,000,000.00 ",34.60382,434.97,5041286,1.376,0.58,469.47,110.22,2.825,0.875,2.452300901,0.576486315
+37,IBM,International Business Machines Corporation,Technology,Information Technology Services,United States," $270,000,000,000.00 ",25.447786,287.56,2700248,0.675,2.35,332.46,212.34,0.142,0.095,0.026040717,0.210461146
+38,WFC,Wells Fargo & Company,Financial Services,Banks - Diversified,United States," $267,000,000,000.00 ",13.471408,87.16,5363191,0.917,2.07,97.76,72.78,0.151,0.057,0.081501844,0.173822223
+39,RTX,RTX Corporation,Industrials,Aerospace & Defense,United States," $264,000,000,000.00 ",36.75985,195.93,1843336,0.298,1.49,214.5,143.56,0.325,0.087,0.359649139,0.204918091
+40,LIN,Linde plc,Basic Materials,Specialty Chemicals,United Kingdom," $245,000,000,000.00 ",35.085426,529.79,1827764,0.723,1.21,548.2,387.78,0.134,0.082,0.141560349,0.141685592
+41,C,Citigroup Inc.,Financial Services,Banks - Diversified,United States," $240,000,000,000.00 ",17.38148,140.79,9152796,1.094,1.7,147.96,86.22,0.561,0.159,0.65344345,0.192665903
+42,AXP,American Express Company,Financial Services,Credit Services,United States," $239,000,000,000.00 ",21.883894,350.58,2772740,1.045,1.08,387.49,288.34,0.176,0.116,0.08944156,0.16522124
+43,MRVL,"Marvell Technology, Inc.",Technology,Semiconductors,United States," $212,000,000,000.00 ",81.31379,235.81,14936032,2.197,0.1,329.88,61.44,-0.804,0.276,2.223907162,0.332301396
+44,STX,Seagate Technology Holdings plc,Technology,Computer Hardware,Singapore," $206,000,000,000.00 ",86.206436,910.34,3969817,2.067,0.33,1145,138.3,1.083,0.441,5.351948133,0.641342211
+45,WDC,Western Digital Corporation,Technology,Computer Hardware,United States," $201,000,000,000.00 ",34.843605,582.585,4789214,2.166,0.1,799.87,65.24,4.829,0.455,7.978924915,0.614063094
+46,QCOM,QUALCOMM Incorporated,Technology,Semiconductors,United States," $199,000,000,000.00 ",20.317938,189.16,7036517,1.638,1.95,259.92,121.99,1.73,-0.035,0.214073462,0.081530878
+47,AMGN,Amgen Inc.,Healthcare,Drug Manufacturers - General,United States," $196,000,000,000.00 ",25.323345,363.39,1628257,0.403,2.77,391.29,269.77,0.044,0.058,0.246172182,0.117378829
+48,TMO,Thermo Fisher Scientific Inc.,Healthcare,Diagnostics & Research,United States," $196,000,000,000.00 ",28.990648,527.05,1232959,0.868,0.36,643.99,403.36,0.113,0.062,0.228081164,0.00758105
+49,APH,Amphenol Corporation,Technology,Electronic Components,United States," $196,000,000,000.00 ",45.706894,159.06,5930598,1.243,0.63,178.52,95.19,0.241,0.584,0.628971761,0.364989999
+50,MCD,McDonald's Corporation,Consumer Cyclical,Restaurants,United States," $195,000,000,000.00 ",22.61944,274.6,2423393,0.418,2.69,341.75,264.53,0.069,0.094,-0.057398673,0.055132603
+51,ADI,"Analog Devices, Inc.",Technology,Semiconductors,United States," $193,000,000,000.00 ",58.789005,395.65,1601207,1.188,1.11,445.91,218.37,1.105,0.372,0.635707971,0.208068041
+52,PEP,"PepsiCo, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,United States," $188,000,000,000.00 ",18.028872,137.38,9047301,0.368,4.15,171.48,133.75,0.278,0.085,0.049523833,0.014872616
+53,NEE,"NextEra Energy, Inc.",Utilities,Utilities - Regulated Electric,United States," $183,000,000,000.00 ",22.324873,87.96,11104006,0.667,2.83,98.75,69.24,1.6,0.073,0.212580508,0.059715194
+54,SCHW,The Charles Schwab Corporation,Financial Services,Capital Markets,United States," $179,000,000,000.00 ",20.500994,103.12,5677427,0.762,1.24,107.5,83.96,0.386,0.158,0.122399994,0.089839336
+55,VZ,Verizon Communications Inc.,Communication Services,Telecom Services,United States," $176,000,000,000.00 ",10.27317,42.12,27000891,0.238,6.72,51.68,38.39,0.043,0.029,0.070596507,0.005743055
+56,BLK,"BlackRock, Inc.",Financial Services,Asset Management,United States," $168,000,000,000.00 ",26.111643,1036.11,592501,1.443,2.25,1219.94,917.39,0.459,0.27,-0.041873359,0.050036753
+57,TJX,"The TJX Companies, Inc.",Consumer Cyclical,Apparel Retail,United States," $167,000,000,000.00 ",29.386406,151.34,4149161,0.623,1.27,170,119.84,0.293,0.092,0.23381177,0.190217663
+58,DIS,The Walt Disney Company,Communication Services,Entertainment,United States," $166,000,000,000.00 ",15.2992,95.62,10231573,1.398,1.57,123.4,92.19,-0.298,0.065,-0.202002319,-0.117764112
+59,GLW,Corning Incorporated,Technology,Electronic Components,United States," $164,000,000,000.00 ",91.77404,190.89,4826139,1.086,0.59,271.78,51.32,1.389,0.2,2.692626998,0.39689832
+60,ABT,Abbott Laboratories,Healthcare,Medical Devices,United States," $164,000,000,000.00 ",26.310925,93.93,6841458,0.607,2.67,137.49,81.97,-0.197,0.078,-0.28256871,-0.027846973
+61,WELL,Welltower Inc.,Real Estate,REIT - Healthcare Facilities,United States," $163,000,000,000.00 ",112.42233,231.59,2495929,0.763,1.28,239.11,155.33,1.579,0.383,0.539754838,0.245463539
+62,GILD,"Gilead Sciences, Inc.",Healthcare,Drug Manufacturers - General,United States," $161,000,000,000.00 ",17.663946,129.83,5847568,0.343,2.53,157.29,107.75,0.548,0.044,0.163018703,0.18038546
+63,DE,Deere & Company,Industrials,Farm & Heavy Construction Machinery,United States," $158,000,000,000.00 ",33.23103,586.86,780573,0.897,1.1,674.19,433,-0.085,-0.111,0.144474539,0.121006321
+64,ETN,Eaton Corporation plc,Industrials,Specialty Industrial Machinery,Ireland," $158,000,000,000.00 ",39.851273,407.28,1401516,1.181,1.08,436.74,311.92,-0.094,0.168,0.152014548,0.232833318
+65,T,AT&T Inc.,Communication Services,Telecom Services,United States," $147,000,000,000.00 ",7.1144776,21.13,46772070,0.422,5.25,29.79,19.89,-0.113,0.029,-0.198899958,0.058485521
+66,DHR,Danaher Corporation,Healthcare,Diagnostics & Research,United States," $141,000,000,000.00 ",38.575584,199.05,3847598,0.823,0.82,242.8,160.93,0.098,0.037,-0.024288483,-0.037186065
+67,BKNG,Booking Holdings Inc.,Consumer Cyclical,Travel Services,United States," $138,000,000,000.00 ",23.534302,178.39,3779353,1.075,0.92,231.8,150.14,2.4,0.162,-0.213525132,0.156440492
+68,CB,Chubb Limited,Financial Services,Insurance - Property & Casualty,Switzerland," $135,000,000,000.00 ",12.299504,347.83,1373831,0.406,1.17,365.29,264.1,0.787,0.102,0.247398729,0.177393678
+69,PLD,"Prologis, Inc.",Real Estate,REIT - Industrial,United States," $134,000,000,000.00 ",35.305763,140.87,2403190,1.34,3.04,150.18,103.41,0.652,0.083,0.341514897,0.05018649
+70,PGR,The Progressive Corporation,Financial Services,Insurance - Property & Casualty,United States," $134,000,000,000.00 ",11.735504,230.72,1477550,0.246,6.02,254.93,189.2,0.098,0.087,-0.014716309,0.209186278
+71,CRM,"Salesforce, Inc.",Technology,Software - Application,United States," $134,000,000,000.00 ",18.946636,163.32,8293110,1.178,1.08,274,146.32,0.522,0.133,-0.376056729,-0.073238565
+72,COP,ConocoPhillips,Energy,Oil & Gas E&P,United States," $133,000,000,000.00 ",18.481356,109.04,3427211,0.122,3.08,135.87,85.57,-0.202,-0.053,0.181232588,0.168819277
+73,SPGI,S&P Global Inc.,Financial Services,Financial Data & Stock Exchanges,United States," $127,000,000,000.00 ",27.246836,430.5,1308579,1.079,0.9,547.82404,361.03122,0.325,0.104,-0.133957672,0.028807281
+74,SYK,Stryker Corporation,Healthcare,Medical Devices,United States," $126,000,000,000.00 ",38.16898,329.78,1362672,0.778,1.07,404.87,281,0.142,0.026,-0.156122247,0.055750388
+75,COF,Capital One Financial Corporation,Financial Services,Credit Services,United States," $124,000,000,000.00 ",62.197533,201.52,2379920,1.022,1.59,259.64,174.24,-0.032,0.463,-0.073629365,0.060375095
+76,PH,Parker-Hannifin Corporation,Industrials,Specialty Industrial Machinery,United States," $121,000,000,000.00 ",35.458134,961.27,363853,1.11,0.84,1034.96,692.02,-0.042,0.106,0.357446683,0.267872063
+77,SBUX,Starbucks Corporation,Consumer Cyclical,Restaurants,United States," $121,000,000,000.00 ",80.92367,106.01,4514754,0.969,2.34,108.88,77.99,0.326,0.088,0.143537084,0.001124097
+78,LMT,Lockheed Martin Corporation,Industrials,Aerospace & Defense,United States," $121,000,000,000.00 ",25.313013,523.22,652778,0.113,2.66,692,410.11,-0.115,0.003,0.15726994,0.095847561
+79,MO,"Altria Group, Inc.",Consumer Defensive,Tobacco,United States," $120,000,000,000.00 ",14.987474,71.79,6110790,0.494,5.92,74.56,54.7,1.063,0.053,0.309300559,0.173662242
+80,LOW,"Lowe's Companies, Inc.",Consumer Cyclical,Home Improvement Retail,United States," $119,000,000,000.00 ",17.889265,211.63,1633495,0.85,2.36,293.06,203.4,-0.007,0.103,-0.053167194,0.035407039
+81,BMY,Bristol-Myers Squibb Company,Healthcare,Drug Manufacturers - General,United States," $118,000,000,000.00 ",16.128853,57.58,11201857,0.235,4.38,62.89,42.52,0.092,0.026,0.243688206,0.009221537
+82,HWM,Howmet Aerospace Inc.,Industrials,Aerospace & Defense,United States," $108,000,000,000.00 ",62.842228,270.85,1429414,1.189,0.18,290.63,169.45,0.714,0.191,0.520540988,0.520811245
+83,SO,The Southern Company,Utilities,Utilities - Regulated Electric,United States," $108,000,000,000.00 ",24.452684,95.61,1733681,0.332,3.18,100.84,83.8,-0.008,0.08,0.058705116,0.13241451
+84,EQIX,"Equinix, Inc.",Real Estate,REIT - Specialty,United States," $104,000,000,000.00 ",72.44727,1051.21,328777,0.971,1.87,1128.68,720.62,0.2,0.121,0.416698328,0.069411443
+85,NEM,Newmont Corporation,Basic Materials,Gold,United States," $102,000,000,000.00 ",12.359274,95.29,3495930,0.482,1.09,134.88,55.37,0.786,0.458,0.610959687,0.117726076
+86,GD,General Dynamics Corporation,Industrials,Aerospace & Defense,United States," $101,000,000,000.00 ",23.58868,375.06,1008544,0.338,1.7,380.71,293.95,0.12,0.103,0.25808143,0.171050424
+87,PNC,"The PNC Financial Services Group, Inc.",Financial Services,Banks - Regional,United States," $101,000,000,000.00 ",14.637421,251.91,1663492,0.897,3.18,256,176.88,0.177,0.138,0.315402017,0.095236866
+88,MAR,"Marriott International, Inc.",Consumer Cyclical,Lodging,United States," $99,175,923,712.00 ",39.383244,376.11,1004818,1.106,0.78,410.98,253.76,0.017,0.126,0.344092877,0.225581986
+89,DUK,Duke Energy Corporation,Utilities,Utilities - Regulated Electric,United States," $97,823,735,808.00 ",19.304615,125.48,2331714,0.373,3.39,134.49,113.9,0.12,0.113,0.098965689,0.084461729
+90,USB,U.S. Bancorp,Financial Services,Banks - Regional,United States," $97,218,035,712.00 ",13.083858,62.41,4835424,0.979,3.36,63.39,43.46,0.148,0.046,0.364256632,0.061639787
+91,ADP,"Automatic Data Processing, Inc.",Technology,Software - Application,United States," $96,703,717,376.00 ",22.567163,241.92,1231875,0.841,2.81,315.98,188.16,0.105,0.07,-0.186963233,0.057980526
+92,MCK,McKesson Corporation,Healthcare,Medical Distribution,United States," $94,359,977,984.00 ",21.010427,805.96,491663,0.315,0.41,999,637,0.372,0.06,0.132533395,0.342882631
+93,WM,"Waste Management, Inc.",Industrials,Waste Management,United States," $93,699,670,016.00 ",33.767006,233.33,1024212,0.448,1.52,248.13,194.11,0.133,0.035,0.050607829,0.120239411
+94,CSX,CSX Corporation,Industrials,Railroads,United States," $91,810,643,968.00 ",30.312883,49.41,7701775,1.211,1.13,49.67,31.8,0.265,0.017,0.493975382,0.107606706
+95,ELV,"Elevance Health, Inc.",Healthcare,Healthcare Plans,United States," $90,389,504,000.00 ",17.636864,416.23,750802,0.683,1.65,427.64,273.71,-0.168,0.026,0.228744423,0.024637852
+96,HCA,"HCA Healthcare, Inc.",Healthcare,Medical Care Facilities,United States," $90,197,843,968.00 ",14.005856,406.59,1648999,1.128,0.76,556.52,330,0.109,0.043,0.082017223,0.140054131
+97,CEG,Constellation Energy Corporation,Utilities,Utilities - Independent Power Producers,United States," $89,768,304,640.00 ",21.84014,251.38,1984037,1.121,0.68,412.7,228.63,10.91,0.638,-0.194242918,0.50476446
+98,FCX,Freeport-McMoRan Inc.,Basic Materials,Copper,United States," $88,438,677,504.00 ",32.550266,61.52,10659039,1.364,0.98,72.28,35.15,1.531,0.088,0.318266722,0.125389234
+99,JCI,Johnson Controls International plc,Industrials,Building Products & Equipment,Ireland," $87,130,603,520.00 ",43.672783,142.81,1670407,1.319,1.14,151.18,102.09,0.389,0.082,0.350950802,0.172850432
+100,CME,CME Group Inc.,Financial Services,Financial Data & Stock Exchanges,United States," $86,815,023,104.00 ",20.483377,240.27,1832414,0.276,2.16,329.16,218.31,0.213,0.144,-0.092926196,0.071212196
+101,MCO,Moody's Corporation,Financial Services,Financial Data & Stock Exchanges,United States," $85,116,329,984.00 ",34.955524,487.28,329557,1.335,0.85,546.88,402.28,0.078,0.081,-0.028403065,0.062761009
+102,SPG,"Simon Property Group, Inc.",Real Estate,REIT - Retail,United States," $83,128,139,776.00 ",15.224078,218.77,2238987,1.327,4.02,229.59,159.33,0.164,0.193,0.402102335,0.170144663
+103,ACN,Accenture plc,Technology,Information Technology Services,Ireland," $82,752,921,600.00 ",10.801118,135.23,7629732,1.122,4.82,291.09,118.15,0.09,0.056,-0.521373863,-0.139284075
+104,SHW,The Sherwin-Williams Company,Basic Materials,Specialty Chemicals,United States," $82,373,828,608.00 ",32.05278,333.99,1077935,1.1,0.96,379.65,289.86,0.075,0.068,-0.041840672,0.046817253
+105,EMR,Emerson Electric Co.,Industrials,Specialty Industrial Machinery,United States," $77,786,685,440.00 ",32.148148,138.88,1278979,1.244,1.6,165.15,122.64,0.279,0.029,0.00333477,0.092723612
+106,CI,The Cigna Group,Healthcare,Healthcare Plans,United States," $77,629,677,568.00 ",12.440017,293.46,524743,0.303,2.13,315.47,239.51,0.291,0.046,-0.028559713,0.064742974
+107,ITW,Illinois Tool Works Inc.,Industrials,Specialty Industrial Machinery,United States," $77,336,633,344.00 ",24.935993,268.81,1109353,1.011,2.4,303.16,238.82,0.118,0.046,0.051441688,0.058721938
+108,ECL,Ecolab Inc.,Basic Materials,Specialty Chemicals,United States," $77,201,121,280.00 ",37.169376,274.31,407016,0.895,1.06,309.27,243.15,0.078,0.1,0.039146356,0.063324438
+109,NOC,Northrop Grumman Corporation,Industrials,Aerospace & Defense,United States," $76,645,523,456.00 ",16.921606,539.63,455477,-0.102,1.74,774,493.84,0.849,0.044,0.066593753,0.095918141
+110,ICE,"Intercontinental Exchange, Inc.",Financial Services,Financial Data & Stock Exchanges,United States," $76,491,218,944.00 ",19.6885,135.26,1890310,0.948,1.54,189.35,121.79,0.797,0.204,-0.246568232,0.039374496
+111,HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,Lodging,United States," $76,371,476,480.00 ",51.29664,335.48,938288,1.052,0.18,358,253.54,0.35,0.11,0.211502242,0.220204895
+112,AON,Aon plc,Financial Services,Insurance Brokers,Ireland," $76,234,153,984.00 ",19.612087,356.94,803710,0.705,0.92,381,304.59,0.271,0.065,-0.001022959,0.097150868
+113,PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,United States," $75,520,114,688.00 ",18.63106,188.36,2663759,0.681,2.68,193.04,118.07,-0.568,0.069,0.44963891,0.225526654
+114,MDLZ,"Mondelez International, Inc.",Consumer Defensive,Confectioners,United States," $75,517,116,416.00 ",29.123764,58.83,6163612,0.408,3.4,71.15,51.2,0.413,0.082,-0.093468287,0.013068825
+115,INTU,Intuit Inc.,Technology,Software - Application,United States," $75,211,726,848.00 ",16.776083,274.96,2505671,0.996,1.75,813.7,252.84,0.107,0.104,-0.62822715,-0.108156809
+116,FDX,FedEx Corporation,Industrials,Integrated Freight & Logistics,United States," $75,087,159,296.00 ",16.97357,314.69,1624824,1.337,1.57,345.37,174.13376,-0.046,0.125,0.667733877,0.075537324
+117,CL,Colgate-Palmolive Company,Consumer Defensive,Household & Personal Products,United States," $73,809,461,248.00 ",35.751938,92.24,2297999,0.319,2.33,99.33,74.55,-0.059,0.084,0.043603697,0.046138373
+118,NXPI,NXP Semiconductors N.V.,Technology,Semiconductors,Netherlands," $73,787,195,392.00 ",27.940727,292.26,1718781,1.805,1.39,339.95,183,1.307,0.122,0.27558927,0.093761412
+119,AEP,"American Electric Power Company, Inc.",Utilities,Utilities - Regulated Electric,United States," $73,688,137,728.00 ",20.034021,135.43,3213520,0.504,2.81,140.58,103.64,0.067,0.102,0.317604688,0.137091178
+120,NSC,Norfolk Southern Corporation,Industrials,Railroads,United States," $73,547,800,576.00 ",27.634598,327.47,400977,1.263,1.65,328.58,257.49,-0.266,0.002,0.26756871,0.068114784
+121,TRV,"The Travelers Companies, Inc.",Financial Services,Insurance - Property & Casualty,United States," $72,069,537,792.00 ",10.110979,338.92,1018749,0.473,1.48,349.35,249.19,3.576,0.01,0.345021188,0.193985338
+122,CTAS,Cintas Corporation,Industrials,Specialty Business Services,United States," $71,880,589,312.00 ",37.898735,179.64,1221406,0.933,1,226.75,161.16,0.097,0.089,-0.162611843,0.139538076
+123,HON,Honeywell International Inc.,Industrials,Conglomerates,United States," $71,735,869,440.00 ",18.084663,226.42,2581380,0.93,4.2,260.28317,195.86786,-0.419,0.024,-0.011438568,0.024641752
+124,ROST,"Ross Stores, Inc.",Consumer Cyclical,Apparel Retail,United States," $71,495,688,192.00 ",31.172028,222.88,2173407,0.879,0.8,242.81,126.32,0.374,0.206,0.718648215,0.136895469
+125,KMI,"Kinder Morgan, Inc.",Energy,Oil & Gas Midstream,United States," $71,461,404,672.00 ",21.557047,32.12,5841454,0.533,3.63,34.81,25.6,0.36,0.138,0.203733461,0.180101748
+126,EOG,"EOG Resources, Inc.",Energy,Oil & Gas E&P,United States," $71,425,490,944.00 ",13.19882,134.1,1589417,0.261,3.04,151.87,101.59,0.396,0.156,0.140879217,0.155728601
+127,SLB,SLB N.V.,Energy,Oil & Gas Equipment & Services,United States," $71,403,954,176.00 ",21.039646,47.76,6014994,0.733,2.47,58.82,31.64,-0.138,0.027,0.338732998,0.113043905
+128,MSI,"Motorola Solutions, Inc.",Technology,Communication Equipment,United States," $70,196,215,808.00 ",34.13075,422.88,466987,0.885,1.14,492.22,359.36,-0.138,0.074,0.023775241,0.150013132
+129,GM,General Motors Company,Consumer Cyclical,Auto Manufacturers,United States," $70,194,634,752.00 ",28.412409,77.85,3544059,1.309,0.92,87.62,48.87,-0.158,-0.009,0.478123166,0.065768114
+130,REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States," $69,667,635,200.00 ",16.235525,664.52,531074,0.236,0.57,821.11,541,-0.072,0.19,0.193657011,0.031444127
+131,URI,"United Rentals, Inc.",Industrials,Rental & Leasing Services,United States," $68,632,436,736.00 ",28.012018,1095.55,214745,1.794,0.72,1143.69,701.59,0.066,0.072,0.34768411,0.287524772
+132,DLR,"Digital Realty Trust, Inc.",Real Estate,REIT - Specialty,United States," $67,882,688,512.00 ",47.85411,180.41,1903162,1.053,2.7,208.14,146.23,0.676,0.167,0.088798098,0.063054349
+133,MPWR,"Monolithic Power Systems, Inc.",Technology,Semiconductors,United States," $66,460,114,944.00 ",97.10983,1352.74,555088,1.71,0.59,1714.09,686.87,0.395,0.261,0.839699483,0.294226075
+134,NKE,"NIKE, Inc.",Consumer Cyclical,Footwear & Accessories,United States," $65,706,954,752.00 ",21.128572,44.37,20107986,1.128,3.7,80.17,40,4.283,-0.011,-0.389070571,-0.215365897
+135,PCAR,PACCAR Inc,Industrials,Farm & Heavy Construction Machinery,United States," $65,559,478,272.00 ",26.504257,124.57,1883895,0.976,1.14,131.88,92.25,0.197,-0.089,0.287267283,0.205759979
+136,AJG,Arthur J. Gallagher & Co.,Financial Services,Insurance Brokers,United States," $65,029,451,776.00 ",40.953075,253.09,864854,0.508,1.11,316.71,190.75,0.162,0.346,-0.183814712,0.136151564
+137,GWW,"W.W. Grainger, Inc.",Industrials,Industrial Distribution,United States," $64,953,921,536.00 ",37.03257,1375.76,182471,1.035,0.67,1390.96,906.52,0.182,0.101,0.324330028,0.259422433
+138,ALL,The Allstate Corporation,Financial Services,Insurance - Property & Casualty,United States," $64,769,679,360.00 ",5.567825,251.61,1023428,0.166,1.72,257.67,188.08,3.384,0.03,0.318441909,0.161084733
+139,TFC,Truist Financial Corporation,Financial Services,Banks - Regional,United States," $64,374,579,200.00 ",12.789603,51.67,5997173,0.875,4.03,56.2,40.78,0.253,0.052,0.187034809,0.033740964
+140,D,"Dominion Energy, Inc.",Utilities,Utilities - Regulated Electric,United States," $61,636,239,360.00 ",20.672565,70.08,3844884,0.636,3.81,70.59,55.85,-0.102,0.231,0.258168432,0.030046497
+141,SRE,Sempra,Utilities,Utilities - Diversified,United States," $61,579,235,328.00 ",32.040813,94.2,1438382,0.568,2.79,101.04,73.85,0.137,-0.039,0.294075834,0.105661849
+142,VALE,Vale S.A.,Basic Materials,Other Industrial Metals & Mining,Brazil," $61,562,105,856.00 ",21.90909,14.46,17845251,0.73,8.7,17.94,9.36,0.22,0.027,0.581406058,0.010641161
+143,TGT,Target Corporation,Consumer Defensive,Discount Stores,United States," $61,379,387,392.00 ",17.852047,135.14,3402886,0.981,3.43,142.82,83.44,-0.247,0.067,0.346711184,-0.090282808
+144,O,Realty Income Corporation,Real Estate,REIT - Retail,United States," $59,036,102,656.00 ",51.893444,63.31,4488451,0.729,5.14,67.94,55.86,0.179,0.12,0.173719555,0.040328325
+145,MET,"MetLife, Inc.",Financial Services,Insurance - Life,United States," $58,970,984,448.00 ",17.727272,91.65,1348341,0.778,2.59,92.49,67.33,0.359,0.027,0.204573987,0.123893466
+146,CARR,Carrier Global Corporation,Industrials,Building Products & Equipment,United States," $57,592,442,880.00 ",46.226665,69.34,5249822,1.309,1.42,81.09,50.24,-0.407,0.024,-0.083485934,0.085601872
+147,DAL,"Delta Air Lines, Inc.",Industrials,Airlines,United States," $57,414,737,920.00 ",14.492537,87.39,10924546,1.288,0.89,95.68,50.45,-0.254,0.187,0.561412771,0.161593341
+148,CTVA,"Corteva, Inc.",Basic Materials,Agricultural Inputs,United States," $57,304,494,080.00 ",46.313515,85.68,1473686,0.558,0.84,87.69,60.535,0.121,0.11,0.156100115,0.156275441
+149,BKR,Baker Hughes Company,Energy,Oil & Gas Equipment & Services,United States," $57,103,474,688.00 ",18.389776,57.56,4931416,0.96,1.6,70.41,38.37,1.325,0.025,0.474530191,0.230570463
+150,TER,"Teradyne, Inc.",Technology,Semiconductor Equipment & Materials,United States," $56,292,560,896.00 ",66.71614,359.6,1565351,1.742,0.14,487.91,88.6,3.148,0.87,2.655653775,0.236390383
+151,ETR,Entergy Corporation,Utilities,Utilities - Regulated Electric,United States," $53,681,766,400.00 ",29.34949,115.05,2464241,0.489,2.25,118.45,81.35,0.012,0.12,0.436855873,0.217093371
+152,AME,"AMETEK, Inc.",Industrials,Specialty Industrial Machinery,United States," $53,628,919,808.00 ",35.34441,233.98,639696,0.99,0.58,244.71,174.43,0.145,0.113,0.297690274,0.121563357
+153,FAST,Fastenal Company,Industrials,Industrial Distribution,United States," $53,372,153,856.00 ",41.141594,46.49,7534197,0.713,1.98,50.63,38.97,0.138,0.124,0.08961737,0.142011124
+154,OXY,Occidental Petroleum Corporation,Energy,Oil & Gas E&P,United States," $52,606,226,432.00 ",71.47297,52.89,6524312,0.15,1.97,67.45,38.8,3.156,-0.083,0.177399474,0.135694682
+155,ROK,"Rockwell Automation, Inc.",Industrials,Specialty Industrial Machinery,United States," $52,534,657,024.00 ",49.02596,472.12,398783,1.54,1.18,497.36,305.44,0.396,0.119,0.38802335,0.118955359
+156,NUE,Nucor Corporation,Basic Materials,Steel,United States," $51,781,455,872.00 ",22.578947,227.37,786504,1.922,0.99,270.9,131.32,3.821,0.213,0.607821168,0.201901218
+157,EA,Electronic Arts Inc.,Communication Services,Electronic Gaming & Multimedia,United States," $51,757,617,152.00 ",58.80627,206.41,1197091,0.641,0.37,206.63,146.97,0.853,0.119,0.369615133,0.084385742
+158,FITB,Fifth Third Bancorp,Financial Services,Banks - Regional,United States," $51,723,198,464.00 ",19.215488,57.07,3214999,0.922,2.83,58.52,40.05,-0.789,0.33,0.339527222,0.123983654
+159,FANG,"Diamondback Energy, Inc.",Energy,Oil & Gas E&P,United States," $51,590,049,792.00 ",189.06184,183.39,1192423,0.407,2.4,214.51,134.3,-0.984,0.042,0.315266735,0.203662233
+160,XEL,Xcel Energy Inc.,Utilities,Utilities - Regulated Electric,United States," $49,979,019,264.00 ",23.072044,80.06,3537622,0.405,2.96,84.23,68.01,0.06,0.029,0.205676557,0.067273315
+161,STT,State Street Corporation,Financial Services,Asset Management,United States," $49,878,958,080.00 ",18.277891,180.22,1710855,1.433,1.86,183.32,101.98,-0.241,-0.028,0.677349143,0.201776547
+162,DVN,Devon Energy Corporation,Energy,Oil & Gas E&P,United States," $48,708,214,784.00 ",11.763231,42.23,6859757,0.432,2.46,52.71,31.45,-0.753,-0.008,0.276194439,0.135317675
+163,EXC,Exelon Corporation,Utilities,Utilities - Regulated Electric,United States," $47,886,139,392.00 ",17.142857,46.8,7833920,0.405,3.62,50.65,42.47,-0.003,0.079,0.111359432,0.115818663
+164,HUM,Humana Inc.,Healthcare,Healthcare Plans,United States," $47,090,524,160.00 ",41.859127,392.22,1010457,0.717,0.9,415,163.11,-0.046,0.235,0.71366835,-0.020945127
+165,AMP,"Ameriprise Financial, Inc.",Financial Services,Asset Management,United States," $45,556,248,576.00 ",12.624814,506.76,350078,1.159,1.34,550.18,422.37,0.66,0.09,-0.053423679,0.167672184
+166,FERG,Ferguson Enterprises Inc.,Industrials,Industrial Distribution,United States," $44,113,096,704.00 ",22.365782,227.46,722212,1.118,1.57,271.64,207.64,0.23,0.036,0.029219643,0.116047138
+167,VTR,"Ventas, Inc.",Real Estate,REIT - Healthcare Facilities,United States," $44,076,150,784.00 ",164.83636,90.66,1572013,0.724,2.21,94.6,64.72,0.1,0.219,0.469386665,0.125240808
+168,DHI,"D.R. Horton, Inc.",Consumer Cyclical,Residential Construction,United States," $42,984,996,864.00 ",14.219513,151.58,1666625,1.361,1.19,184.55,129.11,-0.132,-0.023,0.098279272,0.123904148
+169,AIG,"American International Group, Inc.",Financial Services,Insurance - Diversified,United States," $41,976,426,496.00 ",13.93838,79.17,1117297,0.541,2.53,87.29,71.25,0.216,0.014,-0.016978368,0.133517974
+170,FANUY,Fanuc Corporation,Industrials,Specialty Industrial Machinery,Japan," $41,432,215,552.00 ",40.363636,22.2,25170,0.945,1.52,27.54,12.27,0.11,0.106,0.738449488,-0.019269964
+171,ED,"Consolidated Edison, Inc.",Utilities,Utilities - Regulated Electric,United States," $40,951,021,568.00 ",18.738619,111.12,952532,0.264,3.13,116.23,94.96,0.129,0.062,0.135972996,0.125371636
+172,PYPL,"PayPal Holdings, Inc.",Financial Services,Credit Services,United States," $40,859,123,712.00 ",8.690432,46.32,10182563,1.332,1.21,79.5,38.46,-0.062,0.072,-0.382811739,-0.312262859
+173,PEG,Public Service Enterprise Group Incorporated,Utilities,Utilities - Regulated Electric,United States," $40,139,792,384.00 ",17.820797,80.55,2989180,0.527,3.33,91.26,76.05,0.254,0.194,0.012811703,0.094225759
+174,SYY,Sysco Corporation,Consumer Defensive,Food Distribution,United States," $40,086,048,768.00 ",23.286112,83.83,2635850,0.641,2.62,91.85,68.19,-0.135,0.047,0.112942127,0.049357815
+175,ADM,Archer-Daniels-Midland Company,Consumer Defensive,Farm Products,United States," $38,754,123,776.00 ",35.897324,80.41,1836059,0.609,2.63,85.37,52.23,0.009,0.016,0.511075497,0.090740995
+176,VMC,Vulcan Materials Company,Basic Materials,Building Materials,United States," $38,310,129,664.00 ",34.982227,295.25,1492951,1.05,0.7,331.09,252.35,0.297,0.074,0.098499372,0.119658927
+177,HIG,"The Hartford Insurance Group, Inc.",Financial Services,Insurance - Diversified,United States," $38,043,873,280.00 ",9.766361,138.78,1046203,0.468,1.73,144.5,119.61,0.414,0.061,0.157896801,0.19395634
+178,A,"Agilent Technologies, Inc.",Healthcare,Diagnostics & Research,United States," $37,927,784,448.00 ",26.965862,134.29,1754483,1.255,0.76,160.27,108.35,0.6,0.1,0.090179651,-0.014288697
+179,PCG,PG&E Corporation,Utilities,Utilities - Regulated Electric,United States," $37,812,195,328.00 ",13.310078,17.17,6314481,0.268,1.16,19.16,12.97,0.398,0.15,0.281536957,0.113547743
+180,WEC,"WEC Energy Group, Inc.",Utilities,Utilities - Regulated Electric,United States," $37,445,423,104.00 ",23.038076,114.96,1241226,0.46,3.32,119.91,102.95,0.079,0.09,0.124424068,0.08076109
+181,KMB,Kimberly-Clark Corporation,Consumer Defensive,Household & Personal Products,United States," $37,313,417,216.00 ",21.742746,112.41,3248442,0.279,4.55,137.46,92.42,0.179,0.027,-0.106375972,0.002097844
+182,KR,The Kroger Co.,Consumer Defensive,Grocery Stores,United States," $37,089,669,120.00 ",35.403507,60.54,9911601,0.435,2.38,76.58,54.15,0.132,0.022,-0.125967688,0.119592519
+183,HBAN,Huntington Bancshares Incorporated,Financial Services,Banks - Regional,United States," $36,224,827,392.00 ",13.746155,17.87,12577999,0.952,3.47,19.46,14.89,-0.265,0.336,0.055817171,0.090690554
+184,ROP,"Roper Technologies, Inc.",Technology,Software - Application,United States," $35,916,488,704.00 ",22.215979,355.9,586404,0.752,1.02,566.24,305.96,0.592,0.113,-0.34698046,-0.053047964
+185,MTB,M&T Bank Corporation,Financial Services,Banks - Regional,United States," $35,489,492,992.00 ",13.606962,242.34,1196732,0.569,2.48,243.57,174.76,0.244,0.057,0.2229448,0.147004461
+186,NTRS,Northern Trust Corporation,Financial Services,Asset Management,United States," $33,965,426,688.00 ",19.240042,183.55,805595,1.26,1.74,185.57,118.99,0.426,0.139,0.482517237,0.128994394
+187,NTAP,"NetApp, Inc.",Technology,Software - Infrastructure,United States," $33,084,995,584.00 ",26.5937,168.87,2904839,1.451,1.21,192.83,93.69,0.234,0.125,0.614596439,0.181617248
+188,STLD,"Steel Dynamics, Inc.",Basic Materials,Steel,United States," $32,941,084,672.00 ",24.508585,228.42,1134599,1.542,0.93,288.74,119.89,0.931,0.191,0.682697314,0.314531731
+189,NTR,Nutrien Ltd.,Basic Materials,Agricultural Inputs,Canada," $31,407,941,632.00 ",13.325866,65.43,1437806,1.063,3.36,85.36,53.03,12.5,0.19,0.093772148,0.04380897
+190,DTE,DTE Energy Company,Utilities,Utilities - Regulated Electric,United States," $31,260,416,000.00 ",24.674877,150.27,955490,0.381,3.1,155.75,126.23,-0.444,0.158,0.161710746,0.088271085
+191,AEE,Ameren Corporation,Utilities,Utilities - Regulated Electric,United States," $31,256,328,192.00 ",20.31295,112.94,812323,0.481,2.68,118.32,95.15,0.196,0.037,0.206334693,0.095621517
+192,EQT,EQT Corporation,Energy,Oil & Gas E&P,United States," $30,554,599,424.00 ",9.269449,48.85,10529486,0.55,1.32,68.24,47.9366,4.9,0.499,-0.093500121,0.195944023
+193,CASY,"Casey's General Stores, Inc.",Consumer Cyclical,Specialty Retail,United States," $30,337,736,704.00 ",42.69948,819.83,272104,0.619,0.29,927.85,490,0.66,0.145,0.571753271,0.33985205
+194,CFG,"Citizens Financial Group, Inc.",Financial Services,Banks - Regional,United States," $29,745,514,496.00 ",16.668247,70.34,2606692,0.998,2.62,72.94,45.905,0.468,0.138,0.51597108,0.135682677
+195,RMD,ResMed Inc.,Healthcare,Medical Instruments & Supplies,United States," $29,572,644,864.00 ",19.640654,203.87,1024727,0.775,1.15,293.81,180.27,0.105,0.108,-0.202286812,-0.030615189
+196,GEHC,GE HealthCare Technologies Inc.,Healthcare,Medical Devices,United States," $29,431,496,704.00 ",15.515587,64.7,2540306,0.839,0.22,89.77,58.75,-0.309,0.074,-0.152731063,0.022923699
+197,ATO,Atmos Energy Corporation,Utilities,Utilities - Regulated Gas,United States," $29,411,272,704.00 ",21.699507,176.2,527259,0.598,2.27,192.51,152.8,0.145,0.006,0.166910037,0.149569198
+198,DOV,Dover Corporation,Industrials,Specialty Industrial Machinery,United States," $28,996,640,768.00 ",26.882647,215.33,845130,1.16,0.97,237.54,158.97,0.053,0.101,0.142045423,0.081503212
+199,EIX,Edison International,Utilities,Utilities - Regulated Electric,United States," $28,936,503,296.00 ",8.173913,75.2,1213652,0.649,4.67,76.39,50.19,-0.632,0.077,0.546972957,0.103697968
+200,XYL,Xylem Inc.,Industrials,Specialty Industrial Machinery,United States," $28,813,205,504.00 ",30.15423,121.22,1023570,1.023,1.42,154.27,105.29,0.145,0.027,-0.066923606,0.011439782
+201,HAL,Halliburton Company,Energy,Oil & Gas Equipment & Services,United States," $28,729,327,616.00 ",19,34.39,4694374,0.725,1.98,43.59,20.17,1.335,-0.003,0.587901058,0.110411669
+202,FTI,TechnipFMC plc,Energy,Oil & Gas Equipment & Services,United Kingdom," $28,646,729,728.00 ",27.528736,71.85,1673218,0.696,0.28,77.78,31.88,0.939,0.116,1.040233943,0.542061289
+203,CNP,"CenterPoint Energy, Inc.",Utilities,Utilities - Regulated Electric,United States," $28,482,539,520.00 ",26.711657,43.54,4236051,0.454,2.12,45.22,35.59,0.067,0.019,0.229157892,0.144192908
+204,FE,FirstEnergy Corp.,Utilities,Utilities - Regulated Electric,United States," $27,718,420,480.00 ",26.043476,47.92,1260983,0.454,3.88,52.34,40.01,0.129,0.116,0.230366515,0.094217323
+205,WTW,Willis Towers Watson Public Limited Company,Financial Services,Insurance Brokers,United Kingdom," $27,356,856,320.00 ",17.00822,289.65,376318,0.441,1.33,352.79,240.61,0.33,0.085,-0.053431487,0.065935054
+206,AVB,"AvalonBay Communities, Inc.",Real Estate,REIT - Residential,United States," $27,216,736,256.00 ",23.742575,191.84,716971,0.78,3.76,205,160.1,0.403,0.025,-0.015987778,0.00355708
+207,PPL,PPL Corporation,Utilities,Utilities - Regulated Electric,United States," $26,919,094,272.00 ",21.95092,35.78,3063306,0.589,3.19,40.11,33.17,0.073,0.108,0.075321968,0.085739467
+208,RF,Regions Financial Corporation,Financial Services,Banks - Regional,United States," $26,471,833,600.00 ",12.871369,31.02,10715853,1.012,3.47,31.53,22.7,0.216,0.073,0.298803331,0.13734894
+209,WSM,"Williams-Sonoma, Inc.",Consumer Cyclical,Specialty Retail,United States," $26,110,310,400.00 ",24.887768,221.75,556819,1.485,1.38,244.65,161.76,0.043,0.044,0.274769824,0.241387236
+210,PPG,"PPG Industries, Inc.",Basic Materials,Specialty Chemicals,United States," $26,025,803,776.00 ",16.727795,116.76,999063,1.045,2.43,133.43,93.39,0.042,0.067,0.006725485,-0.055311587
+211,AWK,"American Water Works Company, Inc.",Utilities,Utilities - Regulated Water,United States," $25,521,213,440.00 ",23.130974,130.69,1328416,0.599,2.74,147.87,120.57,-0.048,0.057,-0.059915114,-0.022994016
+212,TROW,"T. Rowe Price Group, Inc.",Financial Services,Asset Management,United States," $25,401,307,136.00 ",12.719957,118.55,1740357,1.497,4.44,121.17,85.22,0.037,0.053,0.211648479,-0.069218818
+213,KEY,KeyCorp,Financial Services,Banks - Regional,United States," $25,149,290,496.00 ",14.294478,23.3,11079445,1.024,3.55,23.72,16.47,0.333,0.118,0.313438578,0.077947449
+214,WST,"West Pharmaceutical Services, Inc.",Healthcare,Medical Instruments & Supplies,United States," $24,988,760,064.00 ",47.414207,353.71,357056,1.159,0.25,367.66,206.8,0.561,0.21,0.548124055,-0.009594514
+215,SYF,Synchrony Financial,Financial Services,Credit Services,United States," $24,366,661,632.00 ",7.4989653,72.44,2158544,1.308,1.66,88.77,63.08,0.201,0.061,0.035271397,0.103586023
+216,VRSK,"Verisk Analytics, Inc.",Industrials,Consulting Services,United States," $24,290,138,112.00 ",28.260672,185.39,1319113,0.688,1.07,306.45,155.94,0.048,0.039,-0.382389185,0.012745579
+217,FCNCA,"First Citizens BancShares, Inc.",Financial Services,Banks - Regional,United States," $24,246,786,048.00 ",12.063124,2092.59,83411,0.613,0.4,2232.21,1623.76,0.236,0.049,-0.014228918,0.216530046
+218,PFG,"Principal Financial Group, Inc.",Financial Services,Asset Management,United States," $24,243,070,976.00 ",16.101866,112.23,1013003,0.888,2.92,113.86,75,8.19,-0.045,0.425910842,0.16529099
+219,PHM,"PulteGroup, Inc.",Consumer Cyclical,Residential Construction,United States," $23,763,173,376.00 ",12.064796,124.75,1372570,1.186,0.83,144.5,107.16,-0.304,-0.124,0.09172066,0.197643847
+220,L,Loews Corporation,Financial Services,Insurance - Property & Casualty,United States," $23,661,363,200.00 ",14.611181,114.99,546735,0.518,0.22,119.1,89.32,-0.063,0.014,0.273653976,0.163015213
+221,CMS,CMS Energy Corporation,Utilities,Utilities - Regulated Electric,United States," $23,292,538,880.00 ",20.886427,75.4,2015057,0.342,3.02,80.36,68.64,0.089,0.116,0.101491682,0.078320233
+222,STZ,"Constellation Brands, Inc.",Consumer Defensive,Beverages - Brewers,United States," $22,898,030,592.00 ",12.767619,134.06,2096267,0.382,3.07,178.14,126.45,0.307,-0.033,-0.199989656,-0.083504042
+223,NI,NiSource Inc.,Utilities,Utilities - Regulated Gas,United States," $22,485,700,608.00 ",23.333334,46.9,2982975,0.542,2.56,49.21,38.45,0.06,0.082,0.215985082,0.170004712
+224,BG,Bunge Global SA,Consumer Defensive,Farm Products,United States," $22,180,151,296.00 ",30.084211,114.32,841607,0.639,2.52,134.87,71.6,-0.764,0.878,0.535653311,0.110401359
+225,FIS,"Fidelity National Information Services, Inc.",Technology,Information Technology Services,United States," $21,698,586,624.00 ",8.135659,41.98,4189662,0.813,4,82.62,37.42,30.406,0.301,-0.459753394,-0.199992115
+226,LEN,Lennar Corporation,Consumer Cyclical,Residential Construction,United States," $20,300,232,704.00 ",13.208463,84.27,2153258,1.394,2.37,144.24,81.18,-0.315,-0.052,-0.261706996,-0.009064279
+227,CTSH,Cognizant Technology Solutions Corporation,Technology,Information Technology Services,United States," $20,135,610,368.00 ",9.234273,42.57,6146512,0.859,3.1,87.03,37.08,0.036,0.058,-0.433476643,-0.077645314
+228,EFX,Equifax Inc.,Industrials,Consulting Services,United States," $20,078,424,064.00 ",29.302818,166.44,763729,1.316,1.35,271.84,150.75,0.34,0.143,-0.365287518,-0.069120009
+229,LNT,Alliant Energy Corporation,Utilities,Utilities - Regulated Electric,United States," $19,732,365,312.00 ",24.025158,76.4,1629256,0.54,2.73,78.81,61.61,0.049,0.05,0.258721326,0.095681152
+230,DKS,"DICK'S Sporting Goods, Inc.",Consumer Cyclical,Specialty Retail,United States," $19,509,762,048.00 ",21.224926,217.98,537628,1.223,2.3,244.38,186.67,0.093,0.627,0.039235277,0.204766126
+231,RS,"Reliance, Inc.",Basic Materials,Steel,United States," $19,358,619,648.00 ",24.688803,379.22,165621,0.962,1.33,419.83,260.31,0.364,0.155,0.158823492,0.219337231
+232,FTV,Fortive Corporation,Technology,Scientific & Technical Instruments,United States," $18,962,356,224.00 ",36.588234,62.2,1271563,0.977,0.39,64.335,46.34,-0.124,0.077,0.177446171,0.036615387
+233,CDW,CDW Corporation,Technology,Information Technology Services,United States," $18,446,319,616.00 ",17.565693,144.39,1116026,0.962,1.75,183.66,97.12,0.077,0.092,-0.180965495,-0.026472694
+234,CF,"CF Industries Holdings, Inc.",Basic Materials,Agricultural Inputs,United States," $17,962,334,208.00 ",10.533333,116.92,1082356,0.39,2.05,141.96,75.42,1.151,0.194,0.247162785,0.207929018
+235,ITT,ITT Inc.,Industrials,Specialty Industrial Machinery,United States," $17,518,766,080.00 ",34.391533,195,596276,1.271,0.79,225.26,154.29,-0.331,0.327,0.247584545,0.1666485
+236,BBY,"Best Buy Co., Inc.",Consumer Cyclical,Specialty Retail,United States," $17,451,517,952.00 ",15.333334,82.8,3588934,1.33,4.8,84.99,55.1,0.379,0.019,0.18581946,-0.013115313
+237,BEN,"Franklin Resources, Inc.",Financial Services,Asset Management,United States," $17,407,844,352.00 ",25.57252,33.5,3872160,1.576,3.94,34.92,21.11,0.872,0.087,0.403537843,0.058696443
+238,WY,Weyerhaeuser Company,Real Estate,REIT - Specialty,United States," $16,908,449,792.00 ",41.875,23.45,6426391,0.911,3.58,27.75,21.16,0.966,-0.02,-0.072587327,-0.041135743
+239,NLY,"Annaly Capital Management, Inc.",Real Estate,REIT - Mortgage,United States," $16,751,265,792.00 ",7.374194,22.86,3834761,1.237,13.12,24.52,19.39,1.225,0.488,0.315893089,0.047047492
+240,IEX,IDEX Corporation,Industrials,Specialty Industrial Machinery,United States," $16,443,185,152.00 ",32.912594,222.16,282262,0.974,1.31,230.18,157.25,0.278,0.089,0.220629581,0.011380269
+241,HST,"Host Hotels & Resorts, Inc.",Real Estate,REIT - Hotel & Motel,United States," $16,081,502,208.00 ",15.768707,23.18,7798886,1.119,3.45,25.41,15.12,1.053,0.028,0.5131243,0.114974579
+242,NDSN,Nordson Corporation,Industrials,Specialty Industrial Machinery,United States," $15,968,763,904.00 ",30.58698,286.6,192590,0.969,1.15,307.74,207.08,0.061,0.085,0.30108681,0.065454388
+243,TSCO,Tractor Supply Company,Consumer Cyclical,Specialty Retail,United States," $15,959,001,088.00 ",14.990149,30.43,5074095,0.456,3.19,63.99,28.36,-0.081,0.036,-0.45917868,-0.023104224
+244,MAS,Masco Corporation,Industrials,Building Products & Equipment,United States," $15,703,007,232.00 ",19.267326,77.84,1584723,1.282,1.64,83.21,58.16,0.2,0.065,0.174756511,0.078179519
+245,TOL,"Toll Brothers, Inc.",Consumer Cyclical,Residential Construction,United States," $13,972,980,736.00 ",11.359423,149.49,592534,1.333,0.7,168.36,113.52,-0.223,-0.076,0.230597136,0.229803221
+246,PNR,Pentair plc,Industrials,Specialty Industrial Machinery,United Kingdom," $12,312,726,528.00 ",19.143217,76.19,2271603,1.029,1.39,113.95,69.93,0.13,0.026,-0.285219576,0.029261531
+247,GGG,Graco Inc.,Industrials,Specialty Industrial Machinery,United States," $12,281,645,056.00 ",24.183006,74,579362,0.921,1.59,95.69,72.51,-0.028,0.022,-0.155631324,0.003151087
+248,BXP,"BXP, Inc.",Real Estate,REIT - Office,United States," $11,914,769,408.00 ",33.57789,66.82,437121,1.039,4.19,79.33,49.72,0.655,0.006,-0.006881344,-0.0610409
+249,APA,APA Corporation,Energy,Oil & Gas E&P,United States," $11,820,044,288.00 ",7.7948713,33.44,3211835,0.347,2.99,45.66,17.86,0.322,-0.119,0.707480548,0.136627608
+250,AES,The AES Corporation,Utilities,Utilities - Diversified,United States," $10,540,470,272.00 ",7.6979165,14.78,5230936,0.942,4.76,17.65,12.33,9.511,0.087,0.252204413,-0.070801135
+251,ZION,"Zions Bancorporation, National Association",Financial Services,Banks - Regional,United States," $10,393,508,864.00 ",10.97205,70.66,1114388,0.791,2.55,71.26,46.19,0.379,0.102,0.295562029,0.098317957
+252,OGE,OGE Energy Corp.,Utilities,Utilities - Regulated Electric,United States," $10,040,111,104.00 ",21.622223,48.65,1079860,0.517,3.49,50.13,41.7,-0.226,0.007,0.133556768,0.121636829
+253,OSK,Oshkosh Corporation,Industrials,Farm & Heavy Construction Machinery,United States," $9,124,490,240.00 ",16.278088,146.34,597461,1.231,1.56,180.49,116.77,-0.605,0.002,0.173826843,0.049292566
+254,SWKS,"Skyworks Solutions, Inc.",Technology,Semiconductors,United States," $9,081,512,960.00 ",25.158333,60.38,3326487,1.497,4.7,90.9,51.93,-0.449,-0.01,-0.190225864,-0.182866233
+255,MTCH,"Match Group, Inc.",Communication Services,Internet Content & Information,United States," $9,062,404,096.00 ",14.828244,38.85,2160530,1.302,2.03,39.785,28.81,0.52,0.039,0.182701836,-0.243323808
+256,WAL,Western Alliance Bancorporation,Financial Services,Banks - Regional,United States," $8,810,167,296.00 ",9.393481,80.69,455882,1.331,2.08,97.23,65.82,-0.078,0.079,-0.032813044,-0.018550796
+257,ACM,AECOM,Industrials,Engineering & Construction,United States," $8,771,689,472.00 ",14.248434,68.25,1402528,0.925,1.74,135.52,66.28,0.285,0.008,-0.401955291,0.024890886
+258,IDA,"IDACORP, Inc.",Utilities,Utilities - Regulated Electric,United States," $8,347,250,176.00 ",25.066553,150.65,315311,0.478,2.36,154.91,117.18,0.1,-0.067,0.311764482,0.119674342
+259,AOS,A. O. Smith Corporation,Industrials,Specialty Industrial Machinery,United States," $8,330,361,856.00 ",16.117332,60.44,1241902,1.153,2.35,81.87,54.16,-0.105,-0.019,-0.124281763,-0.014263786
+260,AGCO,AGCO Corporation,Industrials,Farm & Heavy Construction Machinery,United States," $8,277,743,104.00 ",11.024108,114.32,471136,1.067,1.05,143.78,99.21,4.419,0.143,0.014926943,0.001896863
+261,RHP,"Ryman Hospitality Properties, Inc.",Real Estate,REIT - Hotel & Motel,United States," $7,933,466,624.00 ",33.081577,125.71,402632,1.206,3.75,132.41,83.82,0.035,0.132,0.261902116,0.128528025
+262,ZWS,Zurn Elkay Water Solutions Corporation,Industrials,Pollution & Treatment Controls,United States," $7,933,127,680.00 ",38.495934,47.35,522300,0.805,0.93,53.76,35.73,0.372,0.114,0.251657454,0.142002047
+263,EMN,Eastman Chemical Company,Basic Materials,Specialty Chemicals,United States," $7,726,626,816.00 ",19.528902,67.57,656347,1.083,4.97,83.47,56.11,-0.408,-0.049,-0.130254835,-0.067164991
+264,NOV,NOV Inc.,Energy,Oil & Gas Equipment & Services,United States," $6,779,403,264.00 ",75.56,18.89,1477113,0.916,1.83,21.55,11.78,-0.737,-0.024,0.405985425,0.06626027
+265,SWX,"Southwest Gas Holdings, Inc.",Utilities,Utilities - Regulated Gas,United States," $6,599,140,864.00 ",27.630304,91.18,212195,0.57,2.83,94.43,75.75,0.209,-0.216,0.227453859,0.094020896
+266,STWD,"Starwood Property Trust, Inc.",Real Estate,REIT - Mortgage,United States," $6,328,999,936.00 ",17.515789,16.64,1690504,1.031,11.54,20.99,16.29,-0.604,0.218,-0.116621275,0.004269551
+267,POR,Portland General Electric Company,Utilities,Utilities - Regulated Electric,United States," $6,108,229,632.00 ",23.5625,52.78,684619,0.537,4.03,54.62,39.73,-0.582,-0.053,0.330143901,0.070485304
+268,WH,"Wyndham Hotels & Resorts, Inc.",Consumer Cyclical,Lodging,United States," $5,879,542,272.00 ",31.166668,78.54,755490,0.628,2.1,92.685,69.21,0.026,0.035,-0.102203033,0.03694949
+269,IRDM,Iridium Communications Inc.,Communication Services,Telecom Services,United States," $5,304,171,008.00 ",50.56566,50.06,2015466,0.879,1.19,57.18,15.65,-0.259,0.019,0.602152974,0.060946228
+270,MTH,Meritage Homes Corporation,Consumer Cyclical,Residential Construction,United States," $5,043,450,368.00 ",13.777372,75.5,575072,1.359,2.54,85.38,58.03,-0.515,-0.177,0.028131783,0.116829761
+271,CHH,"Choice Hotels International, Inc.",Consumer Cyclical,Lodging,United States," $4,991,765,504.00 ",14.827027,109.72,417612,0.678,1.05,136.45,84.04,-0.532,0.035,-0.176457289,-0.007789051
+272,SR,Spire Inc.,Utilities,Utilities - Regulated Gas,United States," $4,772,498,944.00 ",16.342106,80.73,211529,0.545,4.09,95.31,71.24,0.31,0.045,0.12678872,0.06604783
+273,NWE,"NorthWestern Energy Group, Inc.",Utilities,Utilities - Regulated Electric,United States," $4,472,247,808.00 ",26.731617,72.71,397674,0.361,3.66,75.18,51.31,-0.176,0.066,0.432919156,0.082711393
+274,DLO,DLocal Limited,Technology,Software - Infrastructure,Uruguay," $4,469,947,904.00 ",23.734375,15.19,2722581,0.939,1.33,16.78,9.81,-0.067,0.549,0.354863979,-0.206388474
+275,AVA,Avista Corporation,Utilities,Utilities - Diversified,United States," $3,462,550,528.00 ",16.693228,41.9,301964,0.236,4.69,43.5,35.5,0.133,-0.076,0.149232454,0.045280759
+276,KBH,KB Home,Consumer Cyclical,Residential Construction,United States," $3,452,963,840.00 ",13.703162,56.32,979463,1.331,1.78,68.71,44.03,-0.712,-0.273,0.020183448,0.088438295
+277,MGEE,"MGE Energy, Inc.",Utilities,Utilities - Regulated Electric,United States," $3,086,532,864.00 ",20.966665,81.77,105249,0.709,2.32,89.5,72.16,0.159,0.108,-0.049458038,0.037216551
+278,PAGS,PagSeguro Digital Ltd.,Technology,Software - Infrastructure,Brazil," $2,585,553,664.00 ",6.5602837,9.25,2385948,1.293,11.24,12.32,7.735,0.122,0.015,0.061465752,-0.284018936
+279,SHO,"Sunstone Hotel Investors, Inc.",Real Estate,REIT - Hotel & Motel,United States," $2,090,188,032.00 ",102,11.22,1660266,0.981,3.21,12.07,8.48,11.704,0.11,0.257582411,0.011154326
+280,XHR,"Xenia Hotels & Resorts, Inc.",Real Estate,REIT - Hotel & Motel,United States," $1,971,618,304.00 ",28.814287,20.17,437863,1.159,2.78,20.83,11.75,0.4,0.022,0.576951571,0.042950861
+281,LEG,"Leggett & Platt, Incorporated",Consumer Cyclical,"Furnishings, Fixtures & Appliances",United States," $1,493,980,288.00 ",6.7950306,10.94,2156822,0.731,1.83,13,7.86,-0.364,-0.102,0.079556975,-0.234749412
+282,ARI,"Apollo Commercial Real Estate Finance, Inc.",Real Estate,REIT - Mortgage,United States," $1,365,779,840.00 ",12.876544,10.43,2582783,1.405,9.78,11.24,9.49,0,0.002,0.116823703,0.029118486
